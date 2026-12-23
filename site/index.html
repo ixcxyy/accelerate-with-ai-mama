@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="de-AT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#020202">
+  <title>Für Mama · Frohe Weihnachten</title>
+  <link rel="icon" href="data:,">
+  
+  <link rel="preload" href="./fonts/script.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./stills/open.webp" as="image">
+  <script type="module" crossorigin src="./assets/index-DN8dkhrZ.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DcQXBxHf.css">
+</head>
+<body>
+  <main>
+    <div id="film">
+      <div id="stage">
+        <div id="stills" aria-hidden="true">
+          <img id="glass" src="./stills/open.webp" alt="" fetchpriority="high">
+          <img id="satin" alt=""><img id="paper" alt="">
+        </div>
+        <canvas id="scene" aria-hidden="true"></canvas>
+        <button id="sound" aria-pressed="false"><i class="icon mute"></i><span>Ton an</span></button>
+        <section id="welcome" class="shot">
+          <h1>Für dich, Mama.</h1>
+          <p>Frohe Weihnachten.</p>
+          <button id="start" class="primary"><span>Geschenk öffnen</span><i class="icon down"></i></button>
+        </section>
+        <section id="title" class="shot" aria-label="Accelerate with AI" inert>
+          <h2 tabindex="-1"><span>ACCELERATE</span> <em>with AI</em></h2>
+        </section>
+        <section id="quick" class="shot poem" inert><p>Mit KI geht vieles<br><em>schneller.</em></p></section>
+        <section id="time" class="shot poem" inert><p>Für dich, Mama,<br>nehm ich mir <em>Zeit.</em></p></section>
+        <section id="cook" class="shot poem" inert><p>Was soll ich<br><em>kochen?</em></p></section>
+        <section id="detail" class="shot" inert>
+          <p>Ich hab noch <mark>Erdäpfel, Eier und Spinat.</mark></p>
+          <p id="question">Was kann ich daraus in <mark>20 Minuten</mark> für <mark>zwei</mark> kochen?</p>
+          <aside id="example"><strong>Ein Beispiel</strong>Eine Erdäpfelpfanne mit Spinat und Spiegelei. Mit vorgekochten Erdäpfeln geht sich das gut aus.</aside>
+        </section>
+        <div id="navigation">
+          <button id="next" class="quiet" hidden>Weiter scrollen<i class="icon down"></i></button>
+          <button id="skip" class="quiet">Direkt zum Gutschein</button>
+        </div>
+        <section id="card" class="shot" aria-label="Geschenkkarte" inert>
+          <div id="face">
+            <div class="front">
+              <svg id="love" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M50 72C36 58 2 43 7 21C12 -1 39 5 50 30C63 4 87 -2 93 21C98 42 65 58 50 72"/></svg>
+              <em id="dedication"></em><small id="emboss"></small>
+            </div>
+            <div class="reverse"><em>Nur wir zwei</em><span>Du bringst deine Fragen mit,<br>ich mach den Kaffee.</span></div>
+          </div>
+          <button id="flip" class="quiet"><i class="icon turn"></i>Karte umdrehen</button>
+        </section>
+      </div>
+    </div>
+    <article id="gift">
+      <h2 id="heading" tabindex="-1"></h2>
+      <p class="meta"></p>
+      <div id="reply" hidden>Ich freu mich, Mama. ❤️ <em>Dein Jonas</em></div>
+      <p id="summary" aria-live="polite"></p>
+      <button id="choose" class="primary">Termin aussuchen<i class="icon right"></i></button>
+      <p id="notice"></p>
+      <div id="letter"></div>
+      <details id="agenda">
+        <summary>Was wir ausprobieren<i class="icon caret"></i></summary>
+        <ol></ol>
+        <section id="cheat">
+          <h3>Drei Fragen für dich</h3>
+          <div></div>
+          <p>Persönliche Daten weglassen. Wichtige Antworten immer an der Originalquelle prüfen.</p>
+        </section>
+        <button id="print" class="quiet">Spickzettel drucken</button>
+      </details>
+      <button id="replay" class="quiet">Geschenk noch einmal ansehen</button>
+    </article>
+    <noscript>Bitte aktiviere JavaScript, um dein Geschenk zu öffnen.</noscript>
+  </main>
+  <dialog id="booking" aria-labelledby="dialog-title">
+    <div class="sheet">
+      <button id="close" aria-label="Schließen"><i class="icon close"></i></button>
+      <h2 id="dialog-title" tabindex="-1"></h2>
+      <div id="fields"></div>
+      <p id="feedback" role="status"></p>
+    </div>
+  </dialog>
+</body>
+</html>
