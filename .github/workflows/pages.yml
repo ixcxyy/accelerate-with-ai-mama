@@ -28,6 +28,7 @@ jobs:
           test -s site/stills/back.webp
           test -s site/KI-Matura.mp4
           test -s site/intro.mp4
+          test -s site/stills/title-mobile.webp
           test -s site/stills/light.bin
           test -f site/fonts/text.woff2
           grep -q noindex site/index.html
