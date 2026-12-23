@@ -11,8 +11,8 @@
   
   <link rel="preload" href="./fonts/script.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./stills/open.webp" as="image">
-  <script type="module" crossorigin src="./assets/index-Cdo7O6pN.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-B0RiPadZ.css">
+  <script type="module" crossorigin src="./assets/index-iLlx038-.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DGSQxyX1.css">
 </head>
 <body>
   <main>
@@ -23,8 +23,10 @@
           <img id="glass" src="./stills/open.webp" alt="" fetchpriority="high">
           <img id="satin" alt=""><img id="paper" alt=""><img id="back-paper" alt="">
         </div>
+        <video id="intro" muted playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1"></video>
         <canvas id="scene" aria-hidden="true"></canvas>
         <button id="sound" aria-pressed="false"><i class="icon mute"></i><span>Ton an</span></button>
+        <button id="reading" aria-label="Schriftgröße anpassen" aria-haspopup="dialog" aria-controls="glasses" hidden><span aria-hidden="true">Aa</span></button>
         <section id="welcome" class="shot">
           <h2>Für dich, Mama.</h2>
           <p>Frohe Weihnachten.</p>
@@ -66,7 +68,7 @@
     <noscript>Bitte aktiviere JavaScript, um dein Geschenk zu öffnen.</noscript>
   </main>
   <div id="speed" role="status" aria-live="polite"></div>
-  <dialog id="glasses" aria-labelledby="read-title">
+  <dialog id="glasses" aria-labelledby="read-title" aria-describedby="brille">
     <button id="leave" aria-label="Schließen"><i class="icon close"></i></button>
     <div id="sample" aria-hidden="true">
       <em>Gutschein.</em>
@@ -74,12 +76,15 @@
         <span class="lens"><em>Gutschein.</em></span>
       </div>
     </div>
-    <h2 id="read-title">Kannst du das eh<br>ohne Brille lesen?</h2>
-    <div class="sizes">
-      <button id="smaller" aria-label="Schrift verkleinern"><b aria-hidden="true" data-symbol="A−"></b>Verkleinern</button>
-      <button id="larger" aria-label="Schrift vergrößern"><b aria-hidden="true" data-symbol="A+"></b>Vergrößern</button>
+    <div class="question">
+      <h2 id="read-title">Passt die Schriftgröße eh so?</h2>
+      <p id="brille">Oder brauchst du doch die Brille, Mama?</p>
     </div>
-    <span id="scale-status" class="visually-hidden" role="status"></span>
+    <div class="sizes">
+      <button id="smaller" aria-label="Kleiner"><b aria-hidden="true" data-symbol="A−"></b>Kleiner</button>
+      <output id="scale-status" aria-label="Schriftgröße" aria-live="polite">100 %</output>
+      <button id="larger" aria-label="Größer"><b aria-hidden="true" data-symbol="A+"></b>Größer</button>
+    </div>
     <button id="fits" class="primary" autofocus>Passt so<i class="icon right"></i></button>
   </dialog>
   <dialog id="booking" aria-labelledby="dialog-title">
