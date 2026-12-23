@@ -25,6 +25,8 @@ jobs:
           test -f site/index.html
           test -f site/stills/open.webp
           test -f site/stills/card.webp
+          test -s site/stills/back.webp
+          test -s site/KI-Matura.mp4
           test -f site/fonts/text.woff2
           grep -q noindex site/index.html
           if grep -rqE '/api/(status|mutate)|GIFT_TOKEN|WEBHOOK_SECRET|Telegram|Bearer |giftAccess' site; then exit 1; fi

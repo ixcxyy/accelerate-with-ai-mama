@@ -11,8 +11,8 @@
   
   <link rel="preload" href="./fonts/script.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./stills/open.webp" as="image">
-  <script type="module" crossorigin src="./assets/index-CxNyxI8M.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-_zlbYRR0.css">
+  <script type="module" crossorigin src="./assets/index-C7hi-cGL.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CRfqAJGl.css">
 </head>
 <body>
   <main>
@@ -21,7 +21,7 @@
       <div id="stage">
         <div id="stills" aria-hidden="true">
           <img id="glass" src="./stills/open.webp" alt="" fetchpriority="high">
-          <img id="satin" alt=""><img id="paper" alt="">
+          <img id="satin" alt=""><img id="paper" alt=""><img id="back-paper" alt="">
         </div>
         <canvas id="scene" aria-hidden="true"></canvas>
         <button id="sound" aria-pressed="false"><i class="icon mute"></i><span>Ton an</span></button>
@@ -42,14 +42,12 @@
           <button id="skip" class="quiet">Direkt zum Gutschein</button>
         </div>
         <section id="card" class="shot" aria-label="Geschenkkarte" inert>
-          <div id="face">
-            <div class="front">
-              <svg id="love" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M50 72C36 58 2 43 7 21C12 -1 39 5 50 30C63 4 87 -2 93 21C98 42 65 58 50 72"/></svg>
-              <em id="dedication"></em><small id="emboss"></small>
-            </div>
-            <div class="reverse" hidden><strong>ACCELERATE</strong><em>with AI</em></div>
+          <div class="front">
+            <svg id="love" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M50 72C36 58 2 43 7 21C12 -1 39 5 50 30C63 4 87 -2 93 21C98 42 65 58 50 72"/></svg>
+            <span class="visually-hidden" id="dedication"></span><small id="emboss"></small>
           </div>
-          <button id="flip" aria-label="Karte umdrehen"><i class="icon turn"></i></button>
+          <div class="reverse visually-hidden" id="greeting" hidden></div>
+          <button id="flip" aria-label="Karte umdrehen" aria-describedby="dedication"></button>
           <button id="replay" aria-label="Geschenk noch einmal ansehen"><i class="icon replay"></i></button>
         </section>
       </div>
@@ -60,9 +58,30 @@
       <p id="summary" aria-live="polite"></p>
       <button id="choose" class="primary">Termin aussuchen<i class="icon right"></i></button>
       <p id="notice"></p>
+      <div id="invite">
+        <p>Willst du’s deinen Arbeitskollegen zeigen?</p>
+        <a href="./KI-Matura.mp4" download="Deine-KI-Matura.mp4"><i class="icon download"></i>Video herunterladen</a>
+      </div>
     </article>
     <noscript>Bitte aktiviere JavaScript, um dein Geschenk zu öffnen.</noscript>
   </main>
+  <div id="speed" role="status" aria-live="polite"></div>
+  <dialog id="glasses" aria-labelledby="read-title">
+    <button id="leave" aria-label="Schließen"><i class="icon close"></i></button>
+    <div id="sample" aria-hidden="true">
+      <em>Gutschein.</em>
+      <div id="loupe" hidden>
+        <span class="lens"><em>Gutschein.</em></span>
+      </div>
+    </div>
+    <h2 id="read-title">Kannst du das eh<br>ohne Brille lesen?</h2>
+    <div class="sizes">
+      <button id="smaller" aria-label="Schrift verkleinern"><b aria-hidden="true" data-symbol="A−"></b>Verkleinern</button>
+      <button id="larger" aria-label="Schrift vergrößern"><b aria-hidden="true" data-symbol="A+"></b>Vergrößern</button>
+    </div>
+    <span id="scale-status" class="visually-hidden" role="status"></span>
+    <button id="fits" class="primary" autofocus>Passt so<i class="icon right"></i></button>
+  </dialog>
   <dialog id="booking" aria-labelledby="dialog-title">
     <div class="sheet">
       <button id="close" aria-label="Schließen"><i class="icon close"></i></button>
