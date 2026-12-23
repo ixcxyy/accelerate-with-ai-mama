@@ -11,11 +11,12 @@
   
   <link rel="preload" href="./fonts/script.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="./stills/open.webp" as="image">
-  <script type="module" crossorigin src="./assets/index-BXm9o4qN.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BJZgoQt_.css">
+  <script type="module" crossorigin src="./assets/index-UP_oOaAU.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DkO0rs5c.css">
 </head>
 <body>
   <main>
+    <h1 class="visually-hidden">Weihnachtsgeschenk für Mama</h1>
     <div id="film">
       <div id="stage">
         <div id="stills" aria-hidden="true">
@@ -25,7 +26,7 @@
         <canvas id="scene" aria-hidden="true"></canvas>
         <button id="sound" aria-pressed="false"><i class="icon mute"></i><span>Ton an</span></button>
         <section id="welcome" class="shot">
-          <h1>Für dich, Mama.</h1>
+          <h2>Für dich, Mama.</h2>
           <p>Frohe Weihnachten.</p>
           <button id="start" class="primary"><span>Geschenk öffnen</span><i class="icon down"></i></button>
         </section>
@@ -33,13 +34,9 @@
           <h2 tabindex="-1"><span>ACCELERATE</span> <em>with AI</em></h2>
         </section>
         <section id="quick" class="shot poem" inert><p>Mit KI geht vieles<br><em>schneller.</em></p></section>
-        <section id="time" class="shot poem" inert><p>Für dich, Mama,<br>nehm ich mir <em>Zeit.</em></p></section>
-        <section id="cook" class="shot poem" inert><p>Was soll ich<br><em>kochen?</em></p></section>
-        <section id="detail" class="shot" inert>
-          <p>Ich hab noch <mark>Erdäpfel, Eier und Spinat.</mark></p>
-          <p id="question">Was kann ich daraus in <mark>20 Minuten</mark> für <mark>zwei</mark> kochen?</p>
-          <aside id="example"><strong>Ein Beispiel</strong>Eine Erdäpfelpfanne mit Spinat und Spiegelei. Mit vorgekochten Erdäpfeln geht sich das gut aus.</aside>
-        </section>
+        <section id="promise" class="shot poem" inert><p>Deshalb schenk ich dir<br>wieder einen<br><em>Gutschein.</em></p></section>
+        <section id="lesson" class="shot poem" inert><p>Ich zeig dir, wie du KI<br>im Job <em>richtig</em> nutzt.</p></section>
+        <section id="punchline" class="shot poem" inert><p>Damit du alle deine<br>Arbeitskollegen<br><em>abhängst.</em></p></section>
         <div id="navigation">
           <button id="next" class="quiet" hidden>Weiter scrollen<i class="icon down"></i></button>
           <button id="skip" class="quiet">Direkt zum Gutschein</button>
@@ -50,7 +47,7 @@
               <svg id="love" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M50 72C36 58 2 43 7 21C12 -1 39 5 50 30C63 4 87 -2 93 21C98 42 65 58 50 72"/></svg>
               <em id="dedication"></em><small id="emboss"></small>
             </div>
-            <div class="reverse"><em>Nur wir zwei</em><span>Du bringst deine Fragen mit,<br>ich mach den Kaffee.</span></div>
+            <div class="reverse" hidden><span>Frohe Weihnachten, Mama.</span><em>Dein Jonas</em></div>
           </div>
           <button id="flip" class="quiet"><i class="icon turn"></i>Karte umdrehen</button>
         </section>
@@ -65,8 +62,7 @@
       <p id="notice"></p>
       <div id="letter"></div>
       <details id="agenda">
-        <summary>Was wir ausprobieren<i class="icon caret"></i></summary>
-        <ol></ol>
+        <summary>Dein Spickzettel<i class="icon caret"></i></summary>
         <section id="cheat">
           <h3>Drei Fragen für dich</h3>
           <div></div>

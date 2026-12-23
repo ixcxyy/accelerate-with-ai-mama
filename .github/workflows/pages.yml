@@ -27,7 +27,7 @@ jobs:
           test -f site/stills/card.webp
           test -f site/fonts/text.woff2
           grep -q noindex site/index.html
-          if grep -rE '/api/(status|mutate)|GIFT_TOKEN|WEBHOOK_SECRET|Telegram|Bearer |giftAccess' site; then exit 1; fi
+          if grep -rqE '/api/(status|mutate)|GIFT_TOKEN|WEBHOOK_SECRET|Telegram|Bearer |giftAccess' site; then exit 1; fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
